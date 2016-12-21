@@ -7,11 +7,10 @@ server ip: 162.246.157.146
 2. Add your public key to authorized key list on our server 
 3. ssh to the server  
 
-   >  ssh ubuntu@cmput466.top
-      cd .ssh/
-      nano authorized_keys 
-      add generated key to above file
-      rm .authorized_keys.swp 
+      >  ssh ubuntu@cmput466.top  
+      >  cd ~/.ssh
+      >  nano authorized_keys 
+      add generated key to above file 
 
 
 setup public key: 
