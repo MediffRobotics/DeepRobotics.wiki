@@ -4,5 +4,5 @@
 - database: robdb  
 
 -----  
-connect to the remote PostgreSQL:  
+- connect to the remote PostgreSQL:  
  > psql -h cmput466.top -U dbuser -d robdb
