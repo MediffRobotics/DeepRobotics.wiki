@@ -8,3 +8,5 @@ server ip: 162.246.157.146
 3. ssh to the server  
 
    >  ssh ubuntu@cmput466.top
+
+setup public key:
