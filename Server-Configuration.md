@@ -1,4 +1,4 @@
 ##PostgreSQL Database  
-- username:
-- password:
-- database:
+- username: dbuser
+- password: mydbpass
+- database: robdb
