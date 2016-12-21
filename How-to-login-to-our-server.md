@@ -14,4 +14,13 @@ server ip: 162.246.157.146
       add generated key to above file 
 
 
-setup public key: 
+4. Generate public key in a new machine:  
+      > ssh-keygen -t rsa  
+      > cd ~/.ssh/  
+      > eval "(ssh-agent -s)"  
+      > ssh-add ~/.ssh/id_rsa  
+ 
+
+
+ 
+ 
