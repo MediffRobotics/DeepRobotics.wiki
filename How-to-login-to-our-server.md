@@ -9,7 +9,7 @@ server ip: 162.246.157.146
 
       >  ssh ubuntu@cmput466.top  
       >  cd ~/.ssh  
-      >  nano authorized_keys 
+      >  nano authorized_keys   
       add generated key to above file 
 
 
