@@ -1,5 +1,5 @@
 - use the browser:
-
+  > http://cmput466.top/img_upload
 
 - use the cli:  
   ```
