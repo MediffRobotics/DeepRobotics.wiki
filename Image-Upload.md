@@ -5,4 +5,7 @@
   ```
   curl -F 'img=@/Users/cheng/Desktop/avatar.jpeg' cmput466.top/img_upload
   ```
-  change the image path
+  change the image path  
+
+- use Python:
+  
