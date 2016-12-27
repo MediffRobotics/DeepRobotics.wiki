@@ -10,3 +10,8 @@
 - use Python:  
   [here](https://github.com/MediffRobotics/DeepRobotics/blob/master/DeepRobSite/script/upload_img.py)  
   change the image path  
+
+- use Matlab:
+  [here](https://github.com/MediffRobotics/DeepRobotics/blob/master/DeepRobSite/script/upload_img.m)  
+  change the image path  
+
