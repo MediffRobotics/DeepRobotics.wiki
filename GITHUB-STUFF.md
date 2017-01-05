@@ -20,5 +20,13 @@ Start to upload:
 Download：   
   >git pull  
 
+Solving submodule: 
+Go to the submodule dirctory. 
+  >sudo rm -r .git  
+
+  >git rm --cached submodule-name  
+  >git commit -m "Remove submodule entry"  
+  >git push  
+
 
 
