@@ -4,7 +4,7 @@
     > export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-0.12.0-cp27-none-linux_x86_64.whl  
     > sudo pip install --upgrade $TF_BINARY_URL  
 
-[see the installation for tensorflow reference: ] (https://www.tensorflow.org/get_started/os_setup#pip_installation)
+[Click herer see the installation for tensorflow reference. ] (https://www.tensorflow.org/get_started/os_setup#pip_installation)
   
 2) Install nvidia driver: 
     >sudo apt-get purge nvidia*
