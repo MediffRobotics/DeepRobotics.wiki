@@ -1,4 +1,5 @@
-1) Set up wireless via comand line:  
+1) Set up wireless via comand line: 
+ 
    Good references:   
 
       1. [Debian Web] (https://wiki.debian.org/NetworkConfiguration)  
