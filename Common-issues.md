@@ -6,6 +6,6 @@
 
 [Click herer see the installation for tensorflow reference. ] (https://www.tensorflow.org/get_started/os_setup#pip_installation)
   
-2) Install nvidia driver: 
-    >sudo apt-get purge nvidia*
-    sudo apt-get install nvidia-current
+2) Install nvidia driver:   
+    > sudo apt-get purge nvidia*
+    > sudo apt-get install nvidia-current
